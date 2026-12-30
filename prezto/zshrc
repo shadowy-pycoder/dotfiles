@@ -95,6 +95,13 @@ alias oct='printf "%#o\n"'
 alias dec='printf "%d\n"'
 alias gtime='/usr/bin/time'
 alias ssh='TERM=xterm-256color ssh'
+#--colors=line:fg:0x89,0xd1,0x85 \
+alias rg="rg --vimgrep \
+  --colors=match:fg:0xee,0xf1,0xf8 \
+  --colors=match:bg:0x6b,0x53,0x00 \
+  --colors=match:style:nobold \
+  --colors=path:fg:0xd1,0x69,0x69 \
+  --colors=column:fg:yellow"
 
 source "$HOME/.cargo/env"
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
