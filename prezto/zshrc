@@ -80,6 +80,8 @@ export PATH=$HOME/.local/bin:$PATH
 export MANPATH=$HOME/tools/ripgrep/doc/man:$MANPATH
 export FPATH=$HOME/tools/ripgrep/complete:$FPATH
 export MANPAGER='nvim +Man!'
+export EDITOR=nvim
+export VISUAL=nvim
 alias lg='lazygit'
 alias ga='git add --verbose'
 alias gl='git pull'
@@ -96,7 +98,7 @@ alias dec='printf "%d\n"'
 alias gtime='/usr/bin/time'
 alias ssh='TERM=xterm-256color ssh'
 #--colors=line:fg:0x89,0xd1,0x85 \
-alias rg="rg --vimgrep \
+alias rg="rg --vimgrep -M 200 --max-columns-preview \
   --colors=match:fg:0xee,0xf1,0xf8 \
   --colors=match:bg:0x6b,0x53,0x00 \
   --colors=match:style:nobold \
